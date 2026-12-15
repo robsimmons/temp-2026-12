@@ -1,0 +1,27 @@
+name = "manifest-build"
+defaultTargets = ["Deps"]
+testDriver = "Test"
+
+[[require]]
+scope = "leanprover-community"
+name = "batteries"
+rev = "v4.36.0"
+
+[[require]]
+scope = "leanprover-community"
+name = "Qq"
+rev = "v4.36.0"
+
+[[require]]
+scope = "leanprover-community"
+name = "aesop"
+rev = "v4.36.0"
+
+[[require]]
+scope = "leanprover-community"
+name = "plausible"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Deps"
+
