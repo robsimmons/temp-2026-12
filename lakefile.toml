@@ -3,8 +3,8 @@ defaultTargets = ["Deps"]
 testDriver = "Test"
 
 [[require]]
-scope = "leanprover-community"
 name = "batteries"
+git = "http://github.com/leanprover-community/batteries"
 rev = "v4.36.0"
 
 [[require]]

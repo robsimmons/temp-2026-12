@@ -1,5 +1,5 @@
 module
 
-import Deps.Foo
+public meta import Deps.Foo
 
 #eval a
