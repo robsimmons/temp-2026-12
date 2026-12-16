@@ -26,7 +26,7 @@
    "subDir": null,
    "scope": "leanprover-community",
    "rev": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
-   "name": "Qq",
+   "name": "../Qq",
    "manifestFile": "lake-manifest.json",
    "inputRev": "v4.36.0",
    "inherited": false,
